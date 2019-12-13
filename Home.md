@@ -1,4 +1,7 @@
 Welcome to the CyberSpace wiki!
+
+**Doelgroep**
+* 11 / 12 jarigen bewust maken van veiligheid online
 **Gameplay:**
 * platformer
 * verzamel diamonds
