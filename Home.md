@@ -10,7 +10,7 @@ Welcome to the CyberSpace wiki!
 * levels worden steeds moeilijker
 * vecht tegen enemies
 
-**Feedback**
+**Feedback eerste schoolbezoek**
 * verschillende thema's in levels
 * eindbaas/eindlevel
 * highscores
@@ -20,3 +20,8 @@ Welcome to the CyberSpace wiki!
 * enemies aanpassen aan level
 * verschillende soorten vragen
 * verborgen level
+
+**Feedback tweede schoolbezoek**
+* mogelijkheid tot karakterkeuze
+* verschillende beloningen per level (munten, diamanten etc)
+* verschillende enemies per level
